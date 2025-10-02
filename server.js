@@ -15,4 +15,5 @@ const peerServer = ExpressPeerServer(server, {
 app.use(express.static('public'));
 
 // Attach PeerServer to the Express app
-app.use('/peerjs', peerServer);
+app.use('/', peerServer);
+
